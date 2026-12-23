@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.wav
+region.jpg
+upright.png
+L0.jpg
+L1.jpg
+*.tif
+The_Garden_of_earthly_delights.jpg
+out.mp4
+.DS_Store

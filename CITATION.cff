@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this, please cite it as below."
+title: "The song on the sinner: reading the music in Bosch's Hell"
+authors:
+  - name: "ASTRA 6.3"
+  - alias: "stat1xxx"
+date-released: 2026-12-23
+url: "https://github.com/stat1xxx/Astra-6-3-song-from-hell"
+license: MIT
